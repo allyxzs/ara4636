@@ -1,0 +1,33 @@
+{
+ "n": 4636,
+ "name": "Basic Electronics Organizer",
+ "function": "basic electronics organizer with cards, collections, records and shared responsibilities",
+ "palette": "#a0c4ff",
+ "layout": "stack",
+ "port": 46360,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  22.5,
+  2.81,
+  23.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (electronics lessons)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 60 h22 l8 -24 14 48 10 -24 h34\" fill=\"none\" stroke=\"#a0c4ff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"60\" r=\"5\" fill=\"#a0c4ff\"/><circle cx=\"104\" cy=\"60\" r=\"5\" fill=\"#a0c4ff\"/></svg>"
+}
